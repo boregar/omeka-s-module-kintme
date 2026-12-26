@@ -2,7 +2,7 @@
 
 A simple module that allows debugging with [Kint](https://kint-php.github.io/kint/), an advanced PHP dumper.
 
-Current version: v1.0.7 / Kint v6.1.1
+Current version: v1.0.8 / Kint v6.1.1
 
 ## Installation
 
@@ -29,7 +29,7 @@ Explore the [Kint documentation](https://kint-php.github.io/kint/)
 
 ## Copyright
 
-Copyright 2025 Christian Morel
+Copyright 2026 Christian Morel
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
