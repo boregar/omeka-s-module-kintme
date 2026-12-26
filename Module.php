@@ -104,9 +104,9 @@ class Module extends AbstractModule {
     $settings = $serviceLocator->get('Omeka\Settings');
     $settings->set('kintme_enabled_mode', 'no');
     $settings->set('kintme_depth_limit', 3);
-    $settings->set('kintme_roles', null);
+    $settings->set('kintme_roles', ['global_admin']);
     $settings->set('kintme_enable_debug_expression', 'no');
-    $settings->set('kintme_debug_expression', '');
+    $settings->set('kintme_debug_expression', '$event->getTarget()');
   }
 
   public function upgrade($oldVersion, $newVersion, ServiceLocatorInterface $serviceLocator) {

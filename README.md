@@ -1,20 +1,27 @@
 # KintMe
 
-A simple module that allows debugging with Kint, an advanced PHP dumper.
+A simple module that allows debugging with [Kint](https://kint-php.github.io/kint/), an advanced PHP dumper.
+
+Current version: v1.0.7 / Kint v6.1.1
 
 ## Installation
 
 See general end user documentation for [Installing a module](http://omeka.org/s/docs/user-manual/modules/#installing-modules)
 
-## To Use
+## Module settings
 
 Once installed and activated, click the **Configure** button to set the following settings:
-- Kint::$enabled_mode: determines what mode Kint will run in.
-- Kint::$return: whether to return or echo the output.
-- Kint::$depth_limit: the maximum depth to parse. 0 for unlimited. Tweak this to balance performance and verbosity. Default 3.
-- Allowed roles: Only users who have one of these roles can see the debug informations. Leave unchecked for no restriction (include anonymous users).
-- Enable debug expression: whether to output a predefined expression on each page.
-- Debug expression: the expression to pass to the d() function.
+- **Kint::$enabled_mode**: determines what mode Kint will run in.
+- **Kint::$depth_limit**: the maximum depth to parse. 0 for unlimited. Tweak this to balance performance and verbosity. Default 3.
+- **Allowed roles**: Only users who have one of these roles can see the debug informations. Leave unchecked for no restriction (include anonymous users).
+- **Enable debug expression**: whether to output a predefined expression on each page.
+- **Debug expression**: the expression to pass to the d() function.
+
+## Usage
+
+Add a call to Kint's **d()** function wherever you need to display debug information in your PHP code (modules, helpers, templates, etc.).
+
+If you want to add the same debug information to each of your site pages, the **debug expression** setting will automatically add the desired call on top of your site pages.
 
 ## Resources
 
